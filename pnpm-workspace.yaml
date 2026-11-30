@@ -22,8 +22,8 @@ overrides:
   # version — same version, different peer resolution — and ModuleSpaceItemService
   # from one instance is not assignable to the other. Deduping the version alone
   # is not enough; the peers have to agree too.
-  '@ionic/angular': 9.0.13
-  '@ionic/core': 9.0.13
+  '@ionic/angular': 9.0.14
+  '@ionic/core': 9.0.14
   # Same fracture again, one layer deeper: @angular/fire@20 bundles
   # @schematics/angular@^20.0.0 / @angular-devkit/schematics@^20.0.0, which in
   # turn drags in @angular-devkit/core@20.3.32. That older devkit/schematics
