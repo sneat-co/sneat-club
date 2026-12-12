@@ -1,0 +1,28 @@
+name: Backend CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    name: Verify the Go module inventory
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Require CI for every Go module and source file
+        run: |
+          git ls-files 'go.mod' '*/go.mod' | diff -u <(echo backend/go.mod) -
+          git ls-files '*.go' ':!backend/**' | diff -u /dev/null -
+
+  backend:
+    uses: sneat-co/cicd/.github/workflows/go-ci.yml@1bc0670eb70818b3908b227c1004ab3a28dacad6
+    with:
+      working-directory: backend
+      zero-uncovered-lines: true
