@@ -1,7 +1,7 @@
 // Main entry point for sneatclub.app
 import { bootstrapApplication } from '@angular/platform-browser';
 import { provideZonelessChangeDetection } from '@angular/core';
-import { provideRouter } from '@angular/router';
+import { provideRouter, withRouterConfig } from '@angular/router';
 import {
   getStandardSneatProviders,
   provideAppInfo,
@@ -35,7 +35,10 @@ bootstrapApplication(App, {
     // SneatApp union yet. Remove the cast once @sneat/core allows any string
     // (or once the renamed app's id is registered).
     provideAppInfo({ appId: 'sneatclub' as SneatApp, appTitle: 'Sneat Club' }),
-    provideRouter([...appRoutes, ...authRoutes]),
+    // A canceled Back during sign-in must keep the original history entry.
+    provideRouter([...appRoutes, ...authRoutes], withRouterConfig({
+      canceledNavigationResolution: 'computed',
+    })),
     provideRolesByType(undefined),
   ],
 }).catch((err) => console.error(err));
