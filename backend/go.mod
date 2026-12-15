@@ -4,7 +4,7 @@ go 1.27.0
 
 toolchain go1.27.4
 
-require github.com/sneat-co/sneat-go-core v0.91.2
+require github.com/sneat-co/sneat-go-core v0.91.4
 
 require (
 	github.com/RoaringBitmap/roaring/v2 v2.33.3 // indirect
@@ -14,7 +14,7 @@ require (
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/strongo/analytics v0.2.14 // indirect
 	github.com/strongo/delaying v0.3.1 // indirect
-	github.com/strongo/logus v0.4.9 // indirect
+	github.com/strongo/logus v0.4.10 // indirect
 	github.com/strongo/random v0.0.3 // indirect
 	github.com/strongo/validation v0.0.20 // indirect
 	golang.org/x/sys v0.49.0 // indirect
