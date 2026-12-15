@@ -1,6 +1,6 @@
 overrides:
   # The app and its workspace runtime share one registration and invitation UI.
-  '@sneat/auth-ui': 0.27.61
+  '@sneat/auth-ui': 0.27.62
   '@sneat/extension-contactus-ui': 0.14.23
   # @angular/* runtime packages — the older extension peers pull older Angular,
   # which fractures HttpParams and friends against this app's 22.1.3. Also collapses
