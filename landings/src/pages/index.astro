@@ -44,6 +44,40 @@ const roadmap = [
   title="Sneat Club — free management software and members' mobile app for sports clubs"
   description="Sneat Club is free club management software for sports clubs — teams, rosters, memberships, registration, schedules, attendance and subs in one place — plus a members' mobile app (Sneat.app) so players and parents keep calendars in sync and share details once. Part of the Sneat platform."
 >
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Sneat Club",
+        "url": "https://sneat.club/",
+        "publisher": {
+          "@id": "https://sneat.co/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Sneat Co.",
+        "url": "https://sneat.co",
+        "@id": "https://sneat.co/#organization"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sneat Club",
+        "url": "https://sneat.club/",
+        "publisher": {
+          "@id": "https://sneat.co/#organization"
+        },
+        "description": "Free club management software for community sports.",
+        "applicationCategory": "SportsApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": 0
+        }
+      }
+    ]
+  })} />
   <!-- Hero -->
   <section class="hero">
     <div class="container">
