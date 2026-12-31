@@ -4,7 +4,7 @@ go 1.27.0
 
 toolchain go1.27.5
 
-require github.com/sneat-co/sneat-go-core v0.94.5
+require github.com/sneat-co/sneat-go-core v0.95.3
 
 require (
 	github.com/RoaringBitmap/roaring/v2 v2.37.0 // indirect
